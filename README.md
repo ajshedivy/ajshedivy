@@ -15,11 +15,23 @@
 
 ## What I'm Building
 
+**Agent platforms**
+- 🌺 **[Ixora](https://github.com/ixora-ai/ixora)** — Self-hostable agent runtime for IBM i, built on AgentOS ([CLI](https://github.com/ixora-ai/ixora-cli) · [docs](https://ixora-docs.mintlify.app/))
+- 👷 **[Bob OS](https://github.com/Bob-Sandbox/bob-os)** — Open source managed agent platform for IBM Bob
+
+**IBM i tools**
 - 🔌 **[IBM i MCP Server](https://github.com/IBM/ibmi-mcp-server)** — MCP server for building AI agents on IBM i
+- ⌨️ **[IBM i CLI](https://github.com/IBM/ibmi-mcp-server/tree/main/packages/cli)** — The `ibmi` command line for querying, exploring, and managing IBM i systems
+- 🧰 **[IBM i Agent Skills](https://github.com/ajshedivy/ibmi-agent-skills)** — Collection of agent skills for IBM i
+- 🦙 **[Models for IBM i](https://github.com/ajshedivy/models-for-i)** — Download and convert LLM models to run on IBM i with llama.cpp
+
+**SDKs**
+- 🧩 **[AgentOS SDK](https://github.com/ixora-ai/agentos-sdk)** — TypeScript SDK for the AgentOS HTTP API
+- 🐍 **[Bob Agent SDK](https://github.com/ajshedivy/bob-agent-sdk)** — Python SDK for building custom agents on IBM Bob Shell
+- 💬 **[ibmi-jev](https://github.com/ajshedivy/ibmi-jev)** — Db2 for i SQL SDK powered by TypeSafe's Jev
+
+**Demos and experiments**
 - 🤖 **[db2i-agents](https://github.com/ajshedivy/db2i-agents)** — AI agent tools, workflows, and demos for Db2 for i
-- 📚 **[Agno Cookbook](https://github.com/ajshedivy/agno-cookbook)** — Customizable examples and demos for the Agno agent framework
-- 💡 **[Db2 for i Context Provider](https://codefori.github.io/docs/extensions/db2i/ai/code-assistant/)** — AI code assistant for Db2 for i
-- 🕸️ **[ibmi-agentos](https://github.com/ajshedivy/ibmi-agentos)** — Multi-agent system for IBM i using Agno
 - 👻 **[OpenAgent](https://github.com/ajshedivy/openagent)** — Open-source AgentOS client
 - 🔍 **[IBM Power Fraud Detection](https://github.com/ajshedivy/IBMi-fraud-detection)** — End-to-end fraud detection pipeline on Power Systems (WIP)
 
@@ -29,26 +41,16 @@
 - 🧑‍💻 **[Continue](https://github.com/continuedev/continue)** — The leading open-source AI code assistant
 - 🧪 **[MCPJam Inspector](https://github.com/MCPJam/inspector)** — MCP testing platform
 - 🔗 **[Mapepire](https://mapepire-ibmi.github.io/)** — Database access layer for Db2 for i
-- ⌨️ **[Code for i](https://codefori.github.io/docs/)** — VSCode extensions for IBM i development
-
+- 🖥️ **[Code for i](https://codefori.github.io/docs/)** — VSCode extensions for IBM i development
 
 ## Writing
 
-- 📝 **[Blog](https://adamshedivy.com/)** — Writing about AI agents, developer tools, and open source
-
-**Agentic AI and IBM i** (TechChannel series)
-- 📖 **[AI Agents for IBM i: A Comprehensive Introduction](https://techchannel.com/ai-with-ibm-i/introduction-ai-agents/)** — Enhancing LLMs with tools and memory for IBM i
-- 🛠️ **[How to Build an AI Agent for IBM i](https://techchannel.com/ai-with-ibm-i/building-ai-agents/)** — Building agents that query system data with natural language
-- 🚀 **[Beyond the Basics: Advanced Capabilities](https://techchannel.com/ai-with-ibm-i/advanced-agentic-ai-capabilities/)** — Memory, knowledge bases, and reasoning for IBM i agents
-
-**Blog Posts**
-- 💻 **[How to Run LLMs on IBM i](https://ajshedivy.notion.site/How-to-run-LLMs-on-IBM-i-1ce662038dd180f8b59bd9cfada2815b)** — Running large language models on IBM i
-- 🔄 **[How to Run LLMs on IBM i Pt. 2](https://ajshedivy.notion.site/How-to-Run-LLMs-on-IBM-i-Pt-2-2ab662038dd18036bf57e41114437a82)** — Continued deep dive into LLMs on IBM i
-- ⚡ **[Code Assistants Deep Dive](https://ajshedivy.notion.site/17e662038dd181928546cb867083c914?v=17e662038dd181879e66000c0ff03ca7)** — AI code assistants and their practical applications
+- 📝 **[adamshedivy.com](https://adamshedivy.com/)** — My blog on AI agents, developer tools, and open source
 
 ## Speaking
 
-🎤 **[Talks & Presentations](https://github.com/ajshedivy/talks)** — Technical presentations on AI and IBM i
+- 🎤 **[Talks & Presentations](https://github.com/ajshedivy/talks)** — Technical presentations on AI and IBM i
+- 🎬 **[IBM TechXchange 2026](https://github.com/ajshedivy/IBMTechXchange2026)** — Slides, demo recordings, and runnable demos from my sessions
 
 Conferences include IBM TechXchange, COMMON POWERUp, COMMON Europe Congress, LUG, WMCPA, and more. Topics range from building LLMs from scratch to agentic AI infrastructure for IBM i.
 
