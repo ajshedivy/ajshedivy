@@ -28,10 +28,12 @@
 - 🧰 **[IBM i Agent Skills](https://github.com/ajshedivy/ibmi-agent-skills)** — Collection of agent skills for IBM i
 - 🦙 **[Models for IBM i](https://github.com/ajshedivy/models-for-i)** — Download and convert LLM models to run on IBM i with llama.cpp
 
-**SDKs**
+**SDKs and templates**
 - 🧩 **[AgentOS SDK](https://github.com/ixora-ai/agentos-sdk)** — TypeScript SDK for the AgentOS HTTP API
 - 🐍 **[Bob Agent SDK](https://github.com/ajshedivy/bob-agent-sdk)** — Python SDK for building custom agents on IBM Bob Shell
 - 💬 **[ibmi-jev](https://github.com/ajshedivy/ibmi-jev)** — Db2 for i SQL SDK powered by TypeSafe's Jev
+- 📦 **[IBM i AgentOS Docker Template](https://github.com/ixora-ai/ibmi-agentos-docker)** — Run a multi-agent system for IBM i on Agno AgentOS, with Podman
+- ☁️ **[IBM i AgentOS OpenShift Template](https://github.com/ixora-ai/ibmi-agentos-openshift)** — The same system in production on OpenShift for IBM Power
 
 **Demos and experiments**
 - 🤖 **[db2i-agents](https://github.com/ajshedivy/db2i-agents)** — AI agent tools, workflows, and demos for Db2 for i
