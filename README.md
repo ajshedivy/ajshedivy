@@ -19,7 +19,7 @@
 ## What I'm Building
 
 **Agent platforms**
-- 🌺 **[Ixora](https://github.com/ixora-ai/ixora)** — Self-hostable agent runtime for IBM i, built on AgentOS ([CLI](https://github.com/ixora-ai/ixora-cli) · [docs](https://ixora-docs.mintlify.app/))
+- 🌺 **[Ixora](https://github.com/ixora-ai/ixora)** — Self-hosted agent runtime for Data Agents, built on AgentOS ([CLI](https://github.com/ixora-ai/ixora-cli) · [docs](https://ixora-docs.mintlify.app/))
 - 👷 **[Bob OS](https://github.com/Bob-Sandbox/bob-os)** — Open source managed agent platform for IBM Bob
 
 **IBM i tools**
